@@ -1,0 +1,730 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Laundry Done</title>
+    <!-- Optional: playful heading font similar to Figma mock -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="phone" aria-label="Laundry Done app prototype">
+      <!-- Page 1: Welcome -->
+      <section class="page page--active" id="page-welcome" aria-label="Welcome page">
+        <div class="page-inner">
+          <h1 class="welcome-title">
+            <span>Welcome!</span>
+          </h1>
+
+          <div class="field-group">
+            <div>
+              <div class="field-label">Find College:</div>
+              <div class="input-shell">
+                <input id="collegeInput" type="text" placeholder="Type here..." />
+              </div>
+            </div>
+
+            <div>
+              <div class="field-label">Enter School Email:</div>
+              <div class="input-shell">
+                <input id="emailInput" type="email" placeholder="Type here..." />
+              </div>
+            </div>
+          </div>
+
+          <button id="createAccountBtn" class="button-primary" type="button">
+            Create Account
+          </button>
+        </div>
+
+        <div class="footer">
+          © <span>Laundry Done 2026</span>
+        </div>
+      </section>
+
+      <!-- Page 2: Select Your Dorm -->
+      <section class="page" id="page-select-dorm" aria-label="Select your dorm page">
+        <button class="back-arrow" id="backToWelcomeBtn" type="button" aria-label="Back">
+          <svg
+            class="back-arrow__icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <path
+              d="M15 18l-6-6 6-6"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </button>
+        <div class="page-inner page-inner--select">
+          <h2 class="title-select title-select--named">Select your dorm:</h2>
+
+          <div class="dorm-list-scroll">
+            <div class="dorm-list">
+              <button class="dorm-button" type="button">Beacon Hall</button>
+              <button class="dorm-button" type="button">Brown Hall</button>
+              <button class="dorm-button" type="button">Clement Hall</button>
+              <button class="dorm-button" type="button">Dogwood Hall</button>
+              <button class="dorm-button" type="button">Geier Hall</button>
+              <button class="dorm-button" type="button">Hess Hall</button>
+              <button class="dorm-button" type="button">Laurel Hall</button>
+              <button class="dorm-button" type="button">Magnolia Hall</button>
+              <button class="dorm-button" type="button">Poplar Hall</button>
+              <button class="dorm-button" type="button">Robinson Hall</button>
+              <button class="dorm-button" type="button">Stokely Hall</button>
+              <button class="dorm-button" type="button">Volunteer Hall</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer">
+          © <span>Laundry Done 2026</span>
+        </div>
+      </section>
+
+      <!-- Dorm pages -->
+      <section
+        class="page page--dorm-home"
+        id="page-dorm-beacon-hall"
+        data-dorm-name="Beacon Hall"
+        aria-label="Beacon Hall home"
+      >
+        <button class="back-arrow back-to-list-btn" type="button" aria-label="Back">
+          <svg class="back-arrow__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+        <button class="profile-icon-btn open-profile-btn" type="button" aria-label="Profile">
+          <img class="profile-icon-btn__img" src="images/profile-icon.png" width="28" height="28" alt="" />
+        </button>
+        <div class="dorm-home-body">
+          <h2 class="title-select title-select--named">Beacon Hall</h2>
+          <div class="brown-hall-stage">
+            <div class="brown-hall-actions">
+              <button class="dorm-button dorm-button--large" type="button">Availability</button>
+              <button class="dorm-button dorm-button--large" type="button">Maintenance Request</button>
+            </div>
+          </div>
+          <div class="dorm-home-fill" role="img" aria-label="Dorm home"></div>
+        </div>
+        <div class="footer">© <span>Laundry Done 2026</span></div>
+      </section>
+
+      <section
+        class="page page--dorm-home"
+        id="page-dorm-brown-hall"
+        data-dorm-name="Brown Hall"
+        aria-label="Brown Hall home"
+      >
+        <button class="back-arrow back-to-list-btn" type="button" aria-label="Back">
+          <svg class="back-arrow__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+        <button class="profile-icon-btn open-profile-btn" type="button" aria-label="Profile">
+          <img class="profile-icon-btn__img" src="images/profile-icon.png" width="28" height="28" alt="" />
+        </button>
+        <div class="dorm-home-body">
+          <h2 class="title-select title-select--named">Brown Hall</h2>
+          <div class="brown-hall-stage">
+            <div class="brown-hall-actions">
+              <button class="dorm-button dorm-button--large" type="button">Availability</button>
+              <button class="dorm-button dorm-button--large" type="button">Maintenance Request</button>
+            </div>
+          </div>
+          <div class="dorm-home-fill" role="img" aria-label="Dorm home"></div>
+        </div>
+        <div class="footer">© <span>Laundry Done 2026</span></div>
+      </section>
+
+      <section class="page page--dorm-home" id="page-dorm-clement-hall" data-dorm-name="Clement Hall" aria-label="Clement Hall home">
+        <button class="back-arrow back-to-list-btn" type="button" aria-label="Back"><svg class="back-arrow__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg></button>
+        <button class="profile-icon-btn open-profile-btn" type="button" aria-label="Profile"><img class="profile-icon-btn__img" src="images/profile-icon.png" width="28" height="28" alt="" /></button>
+        <div class="dorm-home-body"><h2 class="title-select title-select--named">Clement Hall</h2><div class="brown-hall-stage"><div class="brown-hall-actions"><button class="dorm-button dorm-button--large" type="button">Availability</button><button class="dorm-button dorm-button--large" type="button">Maintenance Request</button></div></div><div class="dorm-home-fill" role="img" aria-label="Dorm home"></div></div>
+        <div class="footer">© <span>Laundry Done 2026</span></div>
+      </section>
+      <section class="page page--dorm-home" id="page-dorm-dogwood-hall" data-dorm-name="Dogwood Hall" aria-label="Dogwood Hall home">
+        <button class="back-arrow back-to-list-btn" type="button" aria-label="Back"><svg class="back-arrow__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg></button>
+        <button class="profile-icon-btn open-profile-btn" type="button" aria-label="Profile"><img class="profile-icon-btn__img" src="images/profile-icon.png" width="28" height="28" alt="" /></button>
+        <div class="dorm-home-body"><h2 class="title-select title-select--named">Dogwood Hall</h2><div class="brown-hall-stage"><div class="brown-hall-actions"><button class="dorm-button dorm-button--large" type="button">Availability</button><button class="dorm-button dorm-button--large" type="button">Maintenance Request</button></div></div><div class="dorm-home-fill" role="img" aria-label="Dorm home"></div></div>
+        <div class="footer">© <span>Laundry Done 2026</span></div>
+      </section>
+      <section class="page page--dorm-home" id="page-dorm-geier-hall" data-dorm-name="Geier Hall" aria-label="Geier Hall home">
+        <button class="back-arrow back-to-list-btn" type="button" aria-label="Back"><svg class="back-arrow__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg></button>
+        <button class="profile-icon-btn open-profile-btn" type="button" aria-label="Profile"><img class="profile-icon-btn__img" src="images/profile-icon.png" width="28" height="28" alt="" /></button>
+        <div class="dorm-home-body"><h2 class="title-select title-select--named">Geier Hall</h2><div class="brown-hall-stage"><div class="brown-hall-actions"><button class="dorm-button dorm-button--large" type="button">Availability</button><button class="dorm-button dorm-button--large" type="button">Maintenance Request</button></div></div><div class="dorm-home-fill" role="img" aria-label="Dorm home"></div></div>
+        <div class="footer">© <span>Laundry Done 2026</span></div>
+      </section>
+      <section class="page page--dorm-home" id="page-dorm-hess-hall" data-dorm-name="Hess Hall" aria-label="Hess Hall home">
+        <button class="back-arrow back-to-list-btn" type="button" aria-label="Back"><svg class="back-arrow__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg></button>
+        <button class="profile-icon-btn open-profile-btn" type="button" aria-label="Profile"><img class="profile-icon-btn__img" src="images/profile-icon.png" width="28" height="28" alt="" /></button>
+        <div class="dorm-home-body"><h2 class="title-select title-select--named">Hess Hall</h2><div class="brown-hall-stage"><div class="brown-hall-actions"><button class="dorm-button dorm-button--large" type="button">Availability</button><button class="dorm-button dorm-button--large" type="button">Maintenance Request</button></div></div><div class="dorm-home-fill" role="img" aria-label="Dorm home"></div></div>
+        <div class="footer">© <span>Laundry Done 2026</span></div>
+      </section>
+      <section class="page page--dorm-home" id="page-dorm-laurel-hall" data-dorm-name="Laurel Hall" aria-label="Laurel Hall home">
+        <button class="back-arrow back-to-list-btn" type="button" aria-label="Back"><svg class="back-arrow__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg></button>
+        <button class="profile-icon-btn open-profile-btn" type="button" aria-label="Profile"><img class="profile-icon-btn__img" src="images/profile-icon.png" width="28" height="28" alt="" /></button>
+        <div class="dorm-home-body"><h2 class="title-select title-select--named">Laurel Hall</h2><div class="brown-hall-stage"><div class="brown-hall-actions"><button class="dorm-button dorm-button--large" type="button">Availability</button><button class="dorm-button dorm-button--large" type="button">Maintenance Request</button></div></div><div class="dorm-home-fill" role="img" aria-label="Dorm home"></div></div>
+        <div class="footer">© <span>Laundry Done 2026</span></div>
+      </section>
+      <section class="page page--dorm-home" id="page-dorm-magnolia-hall" data-dorm-name="Magnolia Hall" aria-label="Magnolia Hall home">
+        <button class="back-arrow back-to-list-btn" type="button" aria-label="Back"><svg class="back-arrow__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg></button>
+        <button class="profile-icon-btn open-profile-btn" type="button" aria-label="Profile"><img class="profile-icon-btn__img" src="images/profile-icon.png" width="28" height="28" alt="" /></button>
+        <div class="dorm-home-body"><h2 class="title-select title-select--named">Magnolia Hall</h2><div class="brown-hall-stage"><div class="brown-hall-actions"><button class="dorm-button dorm-button--large" type="button">Availability</button><button class="dorm-button dorm-button--large" type="button">Maintenance Request</button></div></div><div class="dorm-home-fill" role="img" aria-label="Dorm home"></div></div>
+        <div class="footer">© <span>Laundry Done 2026</span></div>
+      </section>
+      <section class="page page--dorm-home" id="page-dorm-poplar-hall" data-dorm-name="Poplar Hall" aria-label="Poplar Hall home">
+        <button class="back-arrow back-to-list-btn" type="button" aria-label="Back"><svg class="back-arrow__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg></button>
+        <button class="profile-icon-btn open-profile-btn" type="button" aria-label="Profile"><img class="profile-icon-btn__img" src="images/profile-icon.png" width="28" height="28" alt="" /></button>
+        <div class="dorm-home-body"><h2 class="title-select title-select--named">Poplar Hall</h2><div class="brown-hall-stage"><div class="brown-hall-actions"><button class="dorm-button dorm-button--large" type="button">Availability</button><button class="dorm-button dorm-button--large" type="button">Maintenance Request</button></div></div><div class="dorm-home-fill" role="img" aria-label="Dorm home"></div></div>
+        <div class="footer">© <span>Laundry Done 2026</span></div>
+      </section>
+      <section class="page page--dorm-home" id="page-dorm-robinson-hall" data-dorm-name="Robinson Hall" aria-label="Robinson Hall home">
+        <button class="back-arrow back-to-list-btn" type="button" aria-label="Back"><svg class="back-arrow__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg></button>
+        <button class="profile-icon-btn open-profile-btn" type="button" aria-label="Profile"><img class="profile-icon-btn__img" src="images/profile-icon.png" width="28" height="28" alt="" /></button>
+        <div class="dorm-home-body"><h2 class="title-select title-select--named">Robinson Hall</h2><div class="brown-hall-stage"><div class="brown-hall-actions"><button class="dorm-button dorm-button--large" type="button">Availability</button><button class="dorm-button dorm-button--large" type="button">Maintenance Request</button></div></div><div class="dorm-home-fill" role="img" aria-label="Dorm home"></div></div>
+        <div class="footer">© <span>Laundry Done 2026</span></div>
+      </section>
+      <section class="page page--dorm-home" id="page-dorm-stokely-hall" data-dorm-name="Stokely Hall" aria-label="Stokely Hall home">
+        <button class="back-arrow back-to-list-btn" type="button" aria-label="Back"><svg class="back-arrow__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg></button>
+        <button class="profile-icon-btn open-profile-btn" type="button" aria-label="Profile"><img class="profile-icon-btn__img" src="images/profile-icon.png" width="28" height="28" alt="" /></button>
+        <div class="dorm-home-body"><h2 class="title-select title-select--named">Stokely Hall</h2><div class="brown-hall-stage"><div class="brown-hall-actions"><button class="dorm-button dorm-button--large" type="button">Availability</button><button class="dorm-button dorm-button--large" type="button">Maintenance Request</button></div></div><div class="dorm-home-fill" role="img" aria-label="Dorm home"></div></div>
+        <div class="footer">© <span>Laundry Done 2026</span></div>
+      </section>
+      <section class="page page--dorm-home" id="page-dorm-volunteer-hall" data-dorm-name="Volunteer Hall" aria-label="Volunteer Hall home">
+        <button class="back-arrow back-to-list-btn" type="button" aria-label="Back"><svg class="back-arrow__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg></button>
+        <button class="profile-icon-btn open-profile-btn" type="button" aria-label="Profile"><img class="profile-icon-btn__img" src="images/profile-icon.png" width="28" height="28" alt="" /></button>
+        <div class="dorm-home-body"><h2 class="title-select title-select--named">Volunteer Hall</h2><div class="brown-hall-stage"><div class="brown-hall-actions"><button class="dorm-button dorm-button--large" type="button">Availability</button><button class="dorm-button dorm-button--large" type="button">Maintenance Request</button></div></div><div class="dorm-home-fill" role="img" aria-label="Dorm home"></div></div>
+        <div class="footer">© <span>Laundry Done 2026</span></div>
+      </section>
+
+      <section class="page" id="page-availability" aria-label="Availability">
+        <button class="back-arrow" id="backFromAvailabilityBtn" type="button" aria-label="Back">
+          <svg class="back-arrow__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+        <div class="page-inner availability-page-inner">
+          <h2 class="title-select title-select--named">Availibilty</h2>
+          <div class="availability-options availability-options--machine">
+            <button class="dorm-button dorm-button--large availability-options__button is-selected" id="availabilityWashersBtn" type="button">Washers</button>
+            <button class="dorm-button dorm-button--large availability-options__button is-off" id="availabilityDryersBtn" type="button">Dryers</button>
+          </div>
+          <div class="machine-panel" id="washersPanel">
+            <div class="machines-grid" id="washersGrid" aria-label="Washer statuses"></div>
+          </div>
+          <div class="machine-panel" id="dryersPanel" hidden>
+            <div class="machines-grid" id="dryersGrid" aria-label="Dryer statuses"></div>
+          </div>
+        </div>
+        <div class="footer">© <span>Laundry Done 2026</span></div>
+      </section>
+
+      <section class="page" id="page-maintenance" aria-label="Maintenance Request">
+        <button class="back-arrow" id="backFromMaintenanceBtn" type="button" aria-label="Back">
+          <svg class="back-arrow__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+        <div class="page-inner maintenance-page-inner">
+          <h2 class="title-select title-select--named maintenance-title">Maintenance Request</h2>
+
+          <div class="maintenance-toggle availability-options availability-options--machine">
+            <button class="dorm-button dorm-button--large availability-options__button is-selected" id="maintenanceWasherBtn" type="button">Washer</button>
+            <button class="dorm-button dorm-button--large availability-options__button is-off" id="maintenanceDryerBtn" type="button">Dryer</button>
+          </div>
+
+          <div class="maintenance-field">
+            <div class="maintenance-dropdown" id="maintenanceDropdown">
+              <button class="maintenance-dropdown__trigger" id="maintenanceNumberBtn" type="button" aria-haspopup="listbox" aria-expanded="false">
+                <span class="maintenance-dropdown__value" id="maintenanceNumberValue">#</span>
+              </button>
+              <div class="maintenance-dropdown__menu" id="maintenanceNumberMenu" role="listbox" hidden>
+                <button class="maintenance-dropdown__item" type="button" data-num="1">1</button>
+                <button class="maintenance-dropdown__item" type="button" data-num="2">2</button>
+                <button class="maintenance-dropdown__item" type="button" data-num="3">3</button>
+                <button class="maintenance-dropdown__item" type="button" data-num="4">4</button>
+                <button class="maintenance-dropdown__item" type="button" data-num="5">5</button>
+                <button class="maintenance-dropdown__item" type="button" data-num="6">6</button>
+                <button class="maintenance-dropdown__item" type="button" data-num="7">7</button>
+                <button class="maintenance-dropdown__item" type="button" data-num="8">8</button>
+                <button class="maintenance-dropdown__item" type="button" data-num="9">9</button>
+                <button class="maintenance-dropdown__item" type="button" data-num="10">10</button>
+                <button class="maintenance-dropdown__item" type="button" data-num="11">11</button>
+                <button class="maintenance-dropdown__item" type="button" data-num="12">12</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="maintenance-field maintenance-field--desc">
+            <div class="maintenance-field__label">Problem Description</div>
+            <textarea class="maintenance-textarea" id="maintenanceDescription" rows="5" placeholder="Type here..."></textarea>
+          </div>
+
+          <button class="dorm-button maintenance-submit-btn" id="maintenanceSubmitBtn" type="button">
+            Submit
+          </button>
+        </div>
+        <div class="footer">© <span>Laundry Done 2026</span></div>
+      </section>
+
+      <!-- Profile -->
+      <section class="page" id="page-profile" aria-label="Profile">
+        <button class="back-arrow" id="backFromProfileBtn" type="button" aria-label="Back">
+          <svg
+            class="back-arrow__icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <path
+              d="M15 18l-6-6 6-6"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </button>
+        <div class="page-inner profile-page-inner">
+          <div class="profile-header">
+            <h2 class="title-select title-select--named profile-header__title">Profile</h2>
+            <div class="profile-menu-wrap" id="profileMenuWrap">
+              <button
+                type="button"
+                class="profile-menu-trigger"
+                id="profileMenuBtn"
+                aria-expanded="false"
+                aria-haspopup="true"
+                aria-controls="profileMenu"
+                aria-label="Open profile menu"
+              >
+                <svg class="profile-menu-trigger__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <circle cx="5" cy="12" r="2" fill="currentColor" />
+                  <circle cx="12" cy="12" r="2" fill="currentColor" />
+                  <circle cx="19" cy="12" r="2" fill="currentColor" />
+                </svg>
+              </button>
+              <div class="profile-menu" id="profileMenu" role="menu" hidden>
+                <button type="button" class="profile-menu__item" id="profileEditItemsBtn" role="menuitem">
+                  Edit items
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="profile-fields">
+            <div class="profile-field">
+              <span class="profile-field__label">School:</span>
+              <span class="profile-field__value" id="profileCollegeDisplay">—</span>
+            </div>
+            <div class="profile-field">
+              <span class="profile-field__label">Dorm:</span>
+              <span class="profile-field__value" id="profileDormDisplay">—</span>
+            </div>
+            <div class="profile-field">
+              <span class="profile-field__label">Email:</span>
+              <span class="profile-field__value" id="profileEmailDisplay">—</span>
+            </div>
+          </div>
+        </div>
+        <div class="footer">
+          © <span>Laundry Done 2026</span>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const allPages = Array.from(document.querySelectorAll(".page"));
+      const welcomePage = document.getElementById("page-welcome");
+      const selectDormPage = document.getElementById("page-select-dorm");
+      const profilePage = document.getElementById("page-profile");
+      const dormPages = Array.from(document.querySelectorAll(".page--dorm-home"));
+
+      const createAccountBtn = document.getElementById("createAccountBtn");
+      const backToWelcomeBtn = document.getElementById("backToWelcomeBtn");
+      const backFromAvailabilityBtn = document.getElementById("backFromAvailabilityBtn");
+      const backFromMaintenanceBtn = document.getElementById("backFromMaintenanceBtn");
+      const backFromProfileBtn = document.getElementById("backFromProfileBtn");
+      const availabilityPage = document.getElementById("page-availability");
+      const maintenancePage = document.getElementById("page-maintenance");
+      const availabilityWashersBtn = document.getElementById("availabilityWashersBtn");
+      const availabilityDryersBtn = document.getElementById("availabilityDryersBtn");
+      const maintenanceSubmitBtn = document.getElementById("maintenanceSubmitBtn");
+      const washersPanel = document.getElementById("washersPanel");
+      const dryersPanel = document.getElementById("dryersPanel");
+      const washersGrid = document.getElementById("washersGrid");
+      const dryersGrid = document.getElementById("dryersGrid");
+      const collegeInput = document.getElementById("collegeInput");
+      const emailInput = document.getElementById("emailInput");
+      const profileMenuWrap = document.getElementById("profileMenuWrap");
+      const profileMenuBtn = document.getElementById("profileMenuBtn");
+      const profileMenu = document.getElementById("profileMenu");
+      const profileEditItemsBtn = document.getElementById("profileEditItemsBtn");
+      const maintenanceWasherBtn = document.getElementById("maintenanceWasherBtn");
+      const maintenanceDryerBtn = document.getElementById("maintenanceDryerBtn");
+      const maintenanceDropdown = document.getElementById("maintenanceDropdown");
+      const maintenanceNumberBtn = document.getElementById("maintenanceNumberBtn");
+      const maintenanceNumberMenu = document.getElementById("maintenanceNumberMenu");
+      const maintenanceNumberValue = document.getElementById("maintenanceNumberValue");
+
+      const profileCollegeDisplay = document.getElementById("profileCollegeDisplay");
+      const profileDormDisplay = document.getElementById("profileDormDisplay");
+      const profileEmailDisplay = document.getElementById("profileEmailDisplay");
+
+      const createAccountBtnDefaultLabel = "Create Account";
+      let profileEditReturnFlow = false;
+      let availabilityReturnPage = null;
+      let maintenanceReturnPage = null;
+      let washerItems = [];
+      let dryerItems = [];
+      let machineCountdownInterval = null;
+
+      const STORAGE_KEYS = {
+        college: "laundryDone.college",
+        email: "laundryDone.email",
+        dorm: "laundryDone.dorm",
+      };
+
+      function showPage(pageEl) {
+        allPages.forEach((p) => p.classList.remove("page--active"));
+        if (pageEl) pageEl.classList.add("page--active");
+      }
+
+      function getDormPageByName(dormName) {
+        const normalized = dormName ? dormName.trim().toLowerCase() : "";
+        return dormPages.find(
+          (page) => (page.getAttribute("data-dorm-name") || "").trim().toLowerCase() === normalized
+        );
+      }
+
+      function restoreInputs() {
+        const savedCollege = localStorage.getItem(STORAGE_KEYS.college);
+        const savedEmail = localStorage.getItem(STORAGE_KEYS.email);
+        if (savedCollege !== null) collegeInput.value = savedCollege;
+        if (savedEmail !== null) emailInput.value = savedEmail;
+      }
+
+      function persistInputs() {
+        localStorage.setItem(STORAGE_KEYS.college, collegeInput.value);
+        localStorage.setItem(STORAGE_KEYS.email, emailInput.value);
+      }
+
+      function updateProfileDisplay() {
+        const college = localStorage.getItem(STORAGE_KEYS.college);
+        const dorm = localStorage.getItem(STORAGE_KEYS.dorm);
+        const email = localStorage.getItem(STORAGE_KEYS.email);
+        profileCollegeDisplay.textContent = college && college.trim() !== "" ? college : "—";
+        profileDormDisplay.textContent = dorm && dorm.trim() !== "" ? dorm : "—";
+        profileEmailDisplay.textContent = email && email.trim() !== "" ? email : "—";
+      }
+
+      function setAvailabilityMode(mode) {
+        const washersSelected = mode === "washers";
+        availabilityWashersBtn.classList.toggle("is-selected", washersSelected);
+        availabilityWashersBtn.classList.toggle("is-off", !washersSelected);
+        availabilityDryersBtn.classList.toggle("is-selected", !washersSelected);
+        availabilityDryersBtn.classList.toggle("is-off", washersSelected);
+        washersPanel.hidden = !washersSelected;
+        dryersPanel.hidden = washersSelected;
+      }
+
+      function setMaintenanceType(type) {
+        const washerSelected = type === "washer";
+        maintenanceWasherBtn.classList.toggle("is-selected", washerSelected);
+        maintenanceWasherBtn.classList.toggle("is-off", !washerSelected);
+        maintenanceDryerBtn.classList.toggle("is-selected", !washerSelected);
+        maintenanceDryerBtn.classList.toggle("is-off", washerSelected);
+      }
+
+      function formatCountdown(totalSeconds) {
+        const minutes = Math.floor(totalSeconds / 60);
+        const seconds = totalSeconds % 60;
+        return `${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+      }
+
+      function randomIntInclusive(min, max) {
+        return Math.floor(Math.random() * (max - min + 1)) + min;
+      }
+
+      function generateMachineData(maxSeconds) {
+        const outOfServiceIndex = randomIntInclusive(0, 11);
+        return Array.from({ length: 12 }, (_, idx) => {
+          const id = idx + 1;
+          if (idx === outOfServiceIndex) {
+            return { id, status: "out", remainingSeconds: null };
+          }
+          const timed = Math.random() < 0.55;
+          if (timed) {
+            return { id, status: "timer", remainingSeconds: randomIntInclusive(1, maxSeconds) };
+          }
+          return { id, status: "open", remainingSeconds: null };
+        });
+      }
+
+      function renderMachineGrid(targetGrid, items, itemLabel, iconPath, ariaPrefix) {
+        targetGrid.innerHTML = "";
+        items.forEach((machine) => {
+          const card = document.createElement("article");
+          card.className = "machine-card";
+
+          const label = document.createElement("h3");
+          label.className = "machine-card__label";
+          label.textContent = `${itemLabel} ${machine.id}`;
+
+          const imageBox = document.createElement("div");
+          imageBox.className = "machine-card__image-box";
+          const icon = document.createElement("img");
+          icon.className = "machine-card__icon";
+          icon.src = iconPath;
+          icon.setAttribute("aria-label", `${ariaPrefix} ${machine.id}`);
+          icon.alt = "";
+          imageBox.appendChild(icon);
+
+          const status = document.createElement("div");
+          status.className = "machine-card__status";
+          if (machine.status === "out") {
+            status.classList.add("machine-card__status--out");
+            status.textContent = "Out of Service";
+          } else if (machine.status === "open") {
+            status.classList.add("machine-card__status--open");
+            status.textContent = "Open";
+          } else {
+            icon.classList.add("machine-card__icon--running");
+            status.classList.add("machine-card__status--timer");
+            status.textContent = formatCountdown(machine.remainingSeconds);
+          }
+
+          card.append(label, imageBox, status);
+          targetGrid.appendChild(card);
+        });
+      }
+
+      function tickMachineItems(items) {
+        let needsRender = false;
+        items.forEach((machine) => {
+          if (machine.status !== "timer") return;
+          if (machine.remainingSeconds > 0) {
+            machine.remainingSeconds -= 1;
+            needsRender = true;
+          }
+          if (machine.remainingSeconds <= 0) {
+            machine.status = "open";
+            machine.remainingSeconds = null;
+            needsRender = true;
+          }
+        });
+        return needsRender;
+      }
+
+      function renderMachines() {
+        renderMachineGrid(washersGrid, washerItems, "Washer", "images/washer-icon.png", "Washer");
+        renderMachineGrid(dryersGrid, dryerItems, "Dryer", "images/dryer-icon.png", "Dryer");
+      }
+
+      function tickMachines() {
+        const washersChanged = tickMachineItems(washerItems);
+        const dryersChanged = tickMachineItems(dryerItems);
+        if (washersChanged || dryersChanged) renderMachines();
+      }
+
+      function initMachines() {
+        washerItems = generateMachineData(3600);
+        dryerItems = generateMachineData(5400);
+        renderMachines();
+        if (machineCountdownInterval) clearInterval(machineCountdownInterval);
+        machineCountdownInterval = setInterval(tickMachines, 1000);
+      }
+
+      function applyWelcomeEditMode() {
+        profileEditReturnFlow = true;
+        welcomePage.classList.add("page-welcome--edit");
+        createAccountBtn.textContent = "Select Dorm";
+      }
+
+      function clearWelcomeEditMode() {
+        profileEditReturnFlow = false;
+        welcomePage.classList.remove("page-welcome--edit");
+        createAccountBtn.textContent = createAccountBtnDefaultLabel;
+      }
+
+      function closeProfileMenu() {
+        profileMenu.hidden = true;
+        profileMenuBtn.setAttribute("aria-expanded", "false");
+      }
+
+      function openProfileMenu() {
+        profileMenu.hidden = false;
+        profileMenuBtn.setAttribute("aria-expanded", "true");
+      }
+
+      profileMenuBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        if (profileMenu.hidden) openProfileMenu();
+        else closeProfileMenu();
+      });
+
+      profileEditItemsBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        closeProfileMenu();
+        applyWelcomeEditMode();
+        showPage(welcomePage);
+      });
+
+      document.addEventListener("click", (e) => {
+        if (profileMenuWrap.contains(e.target)) return;
+        closeProfileMenu();
+      });
+
+      collegeInput.addEventListener("input", persistInputs);
+      emailInput.addEventListener("input", persistInputs);
+      restoreInputs();
+      initMachines();
+      setAvailabilityMode("washers");
+      setMaintenanceType("washer");
+
+      createAccountBtn.addEventListener("click", () => {
+        persistInputs();
+        showPage(selectDormPage);
+      });
+
+      backToWelcomeBtn.addEventListener("click", () => {
+        showPage(welcomePage);
+      });
+
+      document.querySelectorAll("#page-select-dorm .dorm-list .dorm-button").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const dormName = btn.textContent.trim();
+          localStorage.setItem(STORAGE_KEYS.dorm, dormName);
+
+          if (profileEditReturnFlow) {
+            clearWelcomeEditMode();
+            updateProfileDisplay();
+            showPage(profilePage);
+            return;
+          }
+
+          const dormPage = getDormPageByName(dormName);
+          showPage(dormPage || selectDormPage);
+        });
+      });
+
+      document.querySelectorAll(".back-to-list-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          showPage(selectDormPage);
+        });
+      });
+
+      document.querySelectorAll(".open-profile-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          persistInputs();
+          updateProfileDisplay();
+          showPage(profilePage);
+        });
+      });
+
+      document.querySelectorAll(".page--dorm-home .dorm-button--large").forEach((btn) => {
+        if (btn.textContent.trim().toLowerCase() !== "availability") return;
+        btn.addEventListener("click", () => {
+          availabilityReturnPage = btn.closest(".page--dorm-home");
+          showPage(availabilityPage);
+        });
+      });
+
+      document.querySelectorAll(".page--dorm-home .dorm-button--large").forEach((btn) => {
+        if (btn.textContent.trim().toLowerCase() !== "maintenance request") return;
+        btn.addEventListener("click", () => {
+          maintenanceReturnPage = btn.closest(".page--dorm-home");
+          showPage(maintenancePage);
+        });
+      });
+
+      backFromAvailabilityBtn.addEventListener("click", () => {
+        if (availabilityReturnPage) {
+          showPage(availabilityReturnPage);
+          return;
+        }
+        const selectedDorm = localStorage.getItem(STORAGE_KEYS.dorm);
+        const dormPage = getDormPageByName(selectedDorm);
+        showPage(dormPage || selectDormPage);
+      });
+
+      backFromMaintenanceBtn.addEventListener("click", () => {
+        if (maintenanceReturnPage) {
+          showPage(maintenanceReturnPage);
+          return;
+        }
+        const selectedDorm = localStorage.getItem(STORAGE_KEYS.dorm);
+        const dormPage = getDormPageByName(selectedDorm);
+        showPage(dormPage || selectDormPage);
+      });
+
+      maintenanceSubmitBtn.addEventListener("click", () => {
+        if (maintenanceReturnPage) {
+          showPage(maintenanceReturnPage);
+          return;
+        }
+        const selectedDorm = localStorage.getItem(STORAGE_KEYS.dorm);
+        const dormPage = getDormPageByName(selectedDorm);
+        showPage(dormPage || selectDormPage);
+      });
+
+      availabilityWashersBtn.addEventListener("click", () => {
+        setAvailabilityMode("washers");
+      });
+
+      availabilityDryersBtn.addEventListener("click", () => {
+        setAvailabilityMode("dryers");
+      });
+
+      function closeMaintenanceNumberMenu() {
+        maintenanceNumberMenu.hidden = true;
+        maintenanceNumberBtn.setAttribute("aria-expanded", "false");
+      }
+
+      function openMaintenanceNumberMenu() {
+        maintenanceNumberMenu.hidden = false;
+        maintenanceNumberBtn.setAttribute("aria-expanded", "true");
+      }
+
+      maintenanceNumberBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        if (maintenanceNumberMenu.hidden) openMaintenanceNumberMenu();
+        else closeMaintenanceNumberMenu();
+      });
+
+      maintenanceNumberMenu.querySelectorAll("[data-num]").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          maintenanceNumberValue.textContent = btn.getAttribute("data-num");
+          maintenanceDropdown.classList.add("has-value");
+          closeMaintenanceNumberMenu();
+        });
+      });
+
+      document.addEventListener("click", (e) => {
+        if (maintenanceDropdown.contains(e.target)) return;
+        closeMaintenanceNumberMenu();
+      });
+
+      maintenanceWasherBtn.addEventListener("click", () => setMaintenanceType("washer"));
+      maintenanceDryerBtn.addEventListener("click", () => setMaintenanceType("dryer"));
+
+      backFromProfileBtn.addEventListener("click", () => {
+        const selectedDorm = localStorage.getItem(STORAGE_KEYS.dorm);
+        const dormPage = getDormPageByName(selectedDorm);
+        showPage(dormPage || selectDormPage);
+      });
+    </script>
+  </body>
+</html>
+
